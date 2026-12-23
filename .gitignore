@@ -1,0 +1,16 @@
+node_modules/
+dist/
+src-tauri/target/
+src-tauri/gen/
+test-results/
+playwright-report/
+*.tsbuildinfo
+
+.env
+.env.*
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+RepairOS-atsargine-kopija-*.json
+TEST-RESULTS.md
